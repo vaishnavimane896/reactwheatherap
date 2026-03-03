@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.box{
+  width:350px;
+  height:400px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  border-radius:20px;
+  padding:30px 20px;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 20px 40px rgba(0, 0, 0, 0.712);
+  
+}
+.inputData{
+  text-align:center;
+}
+
+.inputfield{
+  width:90%;
+  padding:10px 15px;
+  border-radius:30px;
+  border:none;
+  outline:none;
+  font-size:16px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.inputfield:focus{
+  box-shadow:0 0 10px #fff;
+}
+
+.info{
+  margin-top:40px;
+  text-align:center;
+  color:white;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.location{
+  font-size:22px;
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.temp{
+  font-size:48px;
+  font-weight:bold;
+  margin:10px 0;
+}
+
+.tempmin-max{
+  font-size:14px;
+  opacity:0.8;
+}
+
+p{
+  margin-top:40px;
+  color:white;
+}
+
+/* Wave Animation */
+
+.wave-one,
+.wave-two,
+.wave-three{
+  position:absolute;
+  width:200%;
+  height:200%;
+  top:70%;
+  left:-50%;
+  background:rgba(255,255,255,0.2);
+  border-radius:40%;
+  animation: wave 6s infinite linear;
+}
+
+.wave-two{
+  animation-duration:8s;
+  opacity:0.4;
+}
+
+.wave-three{
+  animation-duration:10s;
+  opacity:0.2;
+}
+
+/* Keyframes */
+
+@keyframes wave{
+  0%{
+    transform:rotate(0deg);
+  }
+  100%{
+    transform:rotate(360deg);
+  }
+}
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
